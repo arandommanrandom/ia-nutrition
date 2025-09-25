@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coach IA Nutrition</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { margin:0; font-family:'Inter', sans-serif; line-height:1.6; color:#333; background:#f9f9f9; }
+    a { text-decoration:none; }
+    header { background: linear-gradient(135deg,#4CAF50,#81C784); color:white; padding:80px 20px; text-align:center; }
+    header h1 { font-size:3em; margin:0; }
+    header p { font-size:1.3em; margin:20px 0 30px; }
+    .btn { background:white; color:#4CAF50; padding:15px 30px; border-radius:50px; font-weight:700; display:inline-block; transition:0.3s; }
+    .btn:hover { background:#f1f1f1; }
+    section { padding:60px 20px; max-width:1000px; margin:auto; }
+    h2 { text-align:center; margin-bottom:50px; color:#4CAF50; font-weight:700; }
+    .features, .plans { display:flex; flex-wrap:wrap; justify-content:space-around; gap:20px; }
+    .feature, .plan { background:white; padding:30px; border-radius:20px; flex:1 1 280px; box-shadow:0 10px 20px rgba(0,0,0,0.05); text-align:center; transition:0.3s; }
+    .feature:hover, .plan:hover { transform:translateY(-5px); box-shadow:0 15px 25px rgba(0,0,0,0.1); }
+    .feature h3, .plan h3 { margin-bottom:15px; color:#4CAF50; }
+    .feature p, .plan ul { font-size:1em; }
+    .plan ul { list-style:none; padding:0; }
+    .plan ul li { padding:8px 0; border-bottom:1px solid #eee; }
+    footer { background:#222; color:white; text-align:center; padding:30px; }
+    footer a { color:white; margin:0 10px; }
+    form { max-width:450px; margin:auto; background:white; padding:30px; border-radius:20px; box-shadow:0 10px 20px rgba(0,0,0,0.05); }
+    input, select, button { padding:15px; margin:10px 0; width:100%; border-radius:10px; border:1px solid #ccc; font-size:1em; }
+    button { background:#4CAF50; color:white; border:none; font-weight:700; cursor:pointer; transition:0.3s; }
+    button:hover { background:#388E3C; }
+    .mockup { text-align:center; margin-top:30px; }
+    .mockup img { max-width:200px; border-radius:30px; box-shadow:0 10px 25px rgba(0,0,0,0.1); }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Ton coach nutrition IA</h1>
+    <p>Prends une photo de ton repas, reçois des conseils personnalisés et atteins tes objectifs santé facilement !</p>
+    <a class="btn" href="#preinscription">Je m'inscris à la beta gratuite</a>
+    <div class="mockup">
+      <img src="https://via.placeholder.com/200x400.png?text=App+Mockup" alt="Mockup App">
+    </div>
+  </header>
+
+  <!-- Fonctionnalités -->
+  <section id="fonctionnalites">
+    <h2>Comment ça marche ?</h2>
+    <div class="features">
+      <div class="feature">
+        <h3>Suivi rapide de tes repas</h3>
+        <p>Ajoute ton repas en quelques secondes ou prends-le en photo.</p>
+      </div>
+      <div class="feature">
+        <h3>Coach IA personnalisé</h3>
+        <p>L’IA analyse ton alimentation et te donne des conseils quotidiens.</p>
+      </div>
+      <div class="feature">
+        <h3>Plans nutrition adaptés</h3>
+        <p>Des recommandations selon ton poids, objectif et rythme de vie.</p>
+      </div>
+      <div class="feature">
+        <h3>Statistiques & progrès</h3>
+        <p>Visualise calories, macros et ton évolution au fil du temps.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Freemium / Premium -->
+  <section id="abonnement">
+    <h2>Commence gratuitement, upgrade pour ton coach perso</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>Gratuit</h3>
+        <ul>
+          <li>Suivi de repas basique</li>
+          <li>Historique simple</li>
+          <li>Notifications quotidiennes</li>
+        </ul>
+        <a class="btn" href="#preinscription">Je teste gratuitement</a>
+      </div>
+      <div class="plan">
+        <h3>Premium 4,99€/mois</h3>
+        <ul>
+          <li>Coach IA avancé</li>
+          <li>Plans nutrition personnalisés</li>
+          <li>Rapports hebdomadaires</li>
+          <li>Recettes locales et suggestions repas</li>
+        </ul>
+        <a class="btn" href="#preinscription">Je passe au premium</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pourquoi nous ? -->
+  <section id="pourquoi">
+    <h2>Pourquoi nous ?</h2>
+    <p>IA personnalisée, simple et fiable, recettes adaptées aux habitudes françaises, suivi sans prise de tête : juste photo et coach IA, disponible sur smartphone et web.</p>
+  </section>
+
+  <!-- Pre-inscription -->
+  <section id="preinscription">
+    <h2>Inscris-toi à la beta et teste ton coach IA</h2>
+    <form action="https://docs.google.com/forms/d/e/TON_FORM_ID/formResponse" method="post" target="_blank">
+      <input type="text" name="entry.123456" placeholder="Nom" required>
+      <input type="email" name="entry.654321" placeholder="Email" required>
+      <select name="entry.111111" required>
+        <option value="">Objectif principal</option>
+        <option value="Perdre du poids">Perdre du poids</option>
+        <option value="Mieux manger">Mieux manger</option>
+        <option value="Autre">Autre</option>
+      </select>
+      <button type="submit">Je m'inscris</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Coach IA Nutrition. Tous droits réservés.</p>
+    <p><a href="#">Mentions légales</a> | <a href="#">Politique de confidentialité</a></p>
+  </footer>
+
+</body>
+</html>
